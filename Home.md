@@ -3,10 +3,8 @@
 This is the documentation for the project management tool called PlanIT.
 
 
-
-<div style="width:100%;height:0;padding-bottom:75%;position:relative;">
- ![GIF](https://giphy.com/embed/PiuL0MyzhlQv9fkNrY)
-</div>
+![image](https://user-images.githubusercontent.com/56917419/234818378-9e1f6552-6f12-4fe2-879c-3ffd304b0719.png)
 
 
-<p><a href="https://giphy.com/gifs/3d-development-isometric-PiuL0MyzhlQv9fkNrY">via GIPHY</a></p>
+
+
