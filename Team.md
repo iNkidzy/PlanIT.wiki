@@ -1,4 +1,4 @@
-# Team members:
+# Team members
 
  This is the team responsible for this project's development and maintenance.
 
