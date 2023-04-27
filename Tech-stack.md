@@ -22,6 +22,3 @@ Extra worth mentioning dependences:
 * Visual Studio Code
 
 * MongoDB Compass
-
-
-![image](https://user-images.githubusercontent.com/56917419/234817471-a5cc69df-da7a-416a-ac89-eb28b6881544.png)
